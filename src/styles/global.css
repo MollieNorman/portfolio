@@ -56,7 +56,7 @@ h4,
 h5,
 h6 {
 	margin: 0 0 0.5rem 0;
-	color: rgb(var(--brown-dark));
+	color: (var(--brown-dark));
 	line-height: 1.2;
 }
 h1 {
@@ -107,7 +107,7 @@ img {
 }
 code {
 	padding: 2px 5px;
-	background-color: rgb(var(--beige));
+	background-color: (var(--beige));
 	border-radius: 2px;
 }
 pre {
@@ -125,7 +125,7 @@ blockquote {
 }
 hr {
 	border: none;
-	border-top: 1px solid rgb(var(--beige));
+	border-top: 1px solid (var(--beige));
 }
 @media (max-width: 720px) {
 	body {
