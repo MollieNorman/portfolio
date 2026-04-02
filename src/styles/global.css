@@ -9,7 +9,7 @@
 	--accent-dark: #825030;
 	--brown-dark: #57341E;
 	--gray: 96, 115, 159;
-	--gray-light: 229, 233, 240;
+	--beige: #EEE0D8;
 	--gray-dark: 34, 41, 57;
 	--gray-gradient: rgba(var(--gray-light), 50%), #fff;
 	--box-shadow:
@@ -107,7 +107,7 @@ img {
 }
 code {
 	padding: 2px 5px;
-	background-color: rgb(var(--gray-light));
+	background-color: rgb(var(--beige));
 	border-radius: 2px;
 }
 pre {
@@ -125,7 +125,7 @@ blockquote {
 }
 hr {
 	border: none;
-	border-top: 1px solid rgb(var(--gray-light));
+	border-top: 1px solid rgb(var(--beige));
 }
 @media (max-width: 720px) {
 	body {
